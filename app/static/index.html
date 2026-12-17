@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LifeBot</title>
+  <meta name="theme-color" content="#14121a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="LifeBot">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tareas.css">
+  <link rel="stylesheet" href="notas.css">
+</head>
+<body>
+  <!-- ========== barra de arriba (la misma en Mi día y en Tareas) ========== -->
+  <header class="n-top">
+    <a class="n-logo" href="#" title="Mi día">LifeBot 💜</a>
+    <nav class="n-tabs" role="tablist">
+      <a role="tab" href="#" data-tab="dia"><span class="ico">🌈</span> Mi día</a>
+      <a role="tab" href="#tareas/calendario" data-tab="calendario"><span class="ico">📅</span> Calendario</a>
+      <a role="tab" href="#tareas/todo" data-tab="todo" id="ir-rec"><span class="ico">☰</span> To Do <span class="n-num" id="rec-num"></span></a>
+      <a role="tab" href="#tareas/uni" data-tab="uni"><span class="ico">🎓</span> Uni</a>
+      <a role="tab" href="#tareas/notas" data-tab="notas"><span class="ico">📚</span> Notas</a>
+    </nav>
+    <div class="n-derecha">
+      <span class="n-estado" id="n-estado"></span>
+      <button class="n-btn cmp-btn" type="button" title="Recordatorios">🔕</button>
+    </div>
+  </header>
+
+  <!-- ========== MI DÍA (formulario diario; pensado para el celular) ========== -->
+  <div id="app-dia">
+    <div class="top">
+      <div id="top-dia">
+        <div class="nav">
+          <button id="antes" aria-label="Día anterior">‹</button>
+          <button class="fecha" id="fecha" title="Volver a hoy"></button>
+          <button id="despues" aria-label="Día siguiente">›</button>
+        </div>
+        <div class="marcador" id="marcador"></div>
+      </div>
+    </div>
+    <div id="vista-dia">
+      <div id="aviso"></div>
+      <main id="form"></main>
+    </div>
+  </div>
+
+  <!-- ========== TAREAS (pensado para la compu): Calendario · To Do · Uni ========== -->
+  <div id="app-tareas" class="notion" hidden>
+    <main id="tareas-main"></main>
+    <aside id="panel" class="n-panel" hidden></aside>
+  </div>
+
+  <!-- compartidos -->
+  <dialog id="modal"></dialog>
+  <div id="toast" hidden></div>
+
+  <!-- Los archivos de tareas solo definen funciones; app.js arranca todo al final. -->
+  <script src="tareas.js"></script>
+  <script src="tareas-panel.js"></script>
+  <script src="vista-todo.js"></script>
+  <script src="vista-calendario.js"></script>
+  <script src="vista-uni.js"></script>
+  <script src="notas-editor.js"></script>
+  <script src="vista-notas.js"></script>
+  <script src="habitos.js"></script>
+  <script src="app.js"></script>
+  <script src="campana.js"></script>
+</body>
+</html>

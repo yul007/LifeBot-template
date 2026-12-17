@@ -1,0 +1,10 @@
+[Unit]
+Description=LifeBot - respaldo todos los días a las 3:00
+
+[Timer]
+OnCalendar=*-*-* 03:00:00
+# Si la compu estaba apagada a las 3:00, respalda apenas prenda.
+Persistent=true
+
+[Install]
+WantedBy=timers.target

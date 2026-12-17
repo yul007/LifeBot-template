@@ -1,0 +1,15 @@
+# Servicio de usuario: corre sin iniciar sesión (gracias a "linger") y se reinicia solo si falla.
+[Unit]
+Description=LifeBot - formulario diario
+
+[Service]
+WorkingDirectory=%h/LifeBot
+Environment=PYTHONUNBUFFERED=1
+Environment=LIFEBOT_HOST=127.0.0.1
+Environment=LIFEBOT_PORT=8000
+ExecStart=/usr/bin/python3 %h/LifeBot/app/server.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

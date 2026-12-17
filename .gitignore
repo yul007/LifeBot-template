@@ -1,0 +1,11 @@
+data/
+__pycache__/
+.DS_Store
+# nunca a GitHub: copias de la base, secretos y ajustes locales de Claude
+*.db
+*.db-journal
+*.sqlite
+.env
+*.pem
+*.key
+.claude/settings.local.json

@@ -1,0 +1,10 @@
+# La laptop vive enchufada: cargar solo hasta 80% alarga la vida de la batería.
+[Unit]
+Description=LifeBot - limitar la carga de la batería al 80%
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'for f in /sys/class/power_supply/BAT*/charge_control_end_threshold; do echo 80 > "$f"; done'
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,705 @@
+{
+  "secciones": [
+    {
+      "id": "sueno",
+      "titulo": "Sueño",
+      "icono": "🌙",
+      "color": "#9AA8FF",
+      "campos": [
+        {
+          "id": "dormir",
+          "tipo": "hora",
+          "etiqueta": "Anoche me dormí"
+        },
+        {
+          "id": "despertar",
+          "tipo": "hora",
+          "etiqueta": "Hoy desperté"
+        },
+        {
+          "id": "calidad",
+          "tipo": "escala",
+          "etiqueta": "Calidad",
+          "opciones": [
+            {
+              "v": 1,
+              "i": "😫",
+              "t": "Fatal"
+            },
+            {
+              "v": 2,
+              "i": "😕",
+              "t": "Mal"
+            },
+            {
+              "v": 3,
+              "i": "😐",
+              "t": "Normal"
+            },
+            {
+              "v": 4,
+              "i": "🙂",
+              "t": "Bien"
+            },
+            {
+              "v": 5,
+              "i": "😴",
+              "t": "Increíble"
+            }
+          ]
+        },
+        {
+          "id": "interrumpido",
+          "tipo": "multi",
+          "etiqueta": "¿Se interrumpió?",
+          "opciones": [
+            {
+              "v": "si",
+              "i": "⏰",
+              "t": "Interrumpido"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animo",
+      "titulo": "Ánimo",
+      "icono": "🌈",
+      "color": "#FFC46B",
+      "campos": [
+        {
+          "id": "nivel",
+          "tipo": "escala",
+          "opciones": [
+            {
+              "v": 1,
+              "i": "😭",
+              "t": "Horrible"
+            },
+            {
+              "v": 2,
+              "i": "😔",
+              "t": "Mal"
+            },
+            {
+              "v": 3,
+              "i": "😐",
+              "t": "Meh"
+            },
+            {
+              "v": 4,
+              "i": "🙂",
+              "t": "Bien"
+            },
+            {
+              "v": 5,
+              "i": "🤩",
+              "t": "Increíble"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentimientos",
+      "titulo": "Sentimientos",
+      "icono": "💛",
+      "color": "#FFCB47",
+      "campos": [
+        {
+          "id": "lista",
+          "tipo": "multi",
+          "opciones": [
+            {
+              "v": "happy",
+              "i": "🎈",
+              "t": "happy"
+            },
+            {
+              "v": "excited",
+              "i": "🎉",
+              "t": "excited"
+            },
+            {
+              "v": "grateful",
+              "i": "💕",
+              "t": "grateful"
+            },
+            {
+              "v": "relaxed",
+              "i": "🏝️",
+              "t": "relaxed"
+            },
+            {
+              "v": "content",
+              "i": "🙏",
+              "t": "content"
+            },
+            {
+              "v": "tired",
+              "i": "🛌",
+              "t": "tired"
+            },
+            {
+              "v": "unsure",
+              "i": "🤔",
+              "t": "unsure"
+            },
+            {
+              "v": "bored",
+              "i": "🍂",
+              "t": "bored"
+            },
+            {
+              "v": "anxious",
+              "i": "⛈️",
+              "t": "anxious"
+            },
+            {
+              "v": "stressed",
+              "i": "😵‍💫",
+              "t": "stressed"
+            },
+            {
+              "v": "sad",
+              "i": "😢",
+              "t": "sad"
+            },
+            {
+              "v": "desperate",
+              "i": "😩",
+              "t": "desperate"
+            },
+            {
+              "v": "enojada",
+              "i": "😠",
+              "t": "enojada"
+            },
+            {
+              "v": "energetica",
+              "i": "🤸‍♀️",
+              "t": "energética"
+            },
+            {
+              "v": "frustracion",
+              "i": "😤",
+              "t": "frustración"
+            },
+            {
+              "v": "miedo",
+              "i": "😨",
+              "t": "miedo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energia",
+      "titulo": "Energía",
+      "icono": "⚡",
+      "color": "#7FE0A8",
+      "campos": [
+        {
+          "id": "nivel",
+          "tipo": "slider",
+          "opciones": [
+            {
+              "v": 1,
+              "i": "🪫",
+              "t": "Vacía"
+            },
+            {
+              "v": 2,
+              "i": "😮‍💨",
+              "t": "Baja"
+            },
+            {
+              "v": 3,
+              "i": "😐",
+              "t": "Media"
+            },
+            {
+              "v": 4,
+              "i": "😊",
+              "t": "Buena"
+            },
+            {
+              "v": 5,
+              "i": "🔋",
+              "t": "Full"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estres",
+      "titulo": "Estrés",
+      "icono": "🌪️",
+      "color": "#FF9AA2",
+      "campos": [
+        {
+          "id": "nivel",
+          "tipo": "slider",
+          "opciones": [
+            {
+              "v": 1,
+              "i": "😌",
+              "t": "Zen"
+            },
+            {
+              "v": 2,
+              "i": "🙂",
+              "t": "Poco"
+            },
+            {
+              "v": 3,
+              "i": "😐",
+              "t": "Algo"
+            },
+            {
+              "v": 4,
+              "i": "😣",
+              "t": "Mucho"
+            },
+            {
+              "v": 5,
+              "i": "🤯",
+              "t": "Explotando"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolor",
+      "titulo": "Dolor",
+      "icono": "🩷",
+      "color": "#FF6F91",
+      "campos": [
+        {
+          "id": "nivel",
+          "tipo": "slider",
+          "etiqueta": "¿Cuánto?",
+          "opciones": [
+            {
+              "v": 0,
+              "i": "😌",
+              "t": "Nada"
+            },
+            {
+              "v": 1,
+              "i": "🙂",
+              "t": "Mínimo"
+            },
+            {
+              "v": 2,
+              "i": "😐",
+              "t": "Leve"
+            },
+            {
+              "v": 3,
+              "i": "😕",
+              "t": "Molesto"
+            },
+            {
+              "v": 4,
+              "i": "😣",
+              "t": "Incómodo"
+            },
+            {
+              "v": 5,
+              "i": "😖",
+              "t": "Moderado"
+            },
+            {
+              "v": 6,
+              "i": "😫",
+              "t": "Fuerte"
+            },
+            {
+              "v": 7,
+              "i": "😩",
+              "t": "Muy fuerte"
+            },
+            {
+              "v": 8,
+              "i": "😭",
+              "t": "Intenso"
+            },
+            {
+              "v": 9,
+              "i": "😵",
+              "t": "Terrible"
+            },
+            {
+              "v": 10,
+              "i": "🆘",
+              "t": "Insoportable"
+            }
+          ]
+        },
+        {
+          "id": "donde",
+          "tipo": "multi",
+          "etiqueta": "¿Dónde?",
+          "opciones": [
+            {
+              "v": "pelvis",
+              "i": "🌸",
+              "t": "Pelvis"
+            },
+            {
+              "v": "espalda",
+              "i": "🔙",
+              "t": "Espalda baja"
+            },
+            {
+              "v": "piernas",
+              "i": "🦿",
+              "t": "Piernas"
+            },
+            {
+              "v": "digestivo",
+              "i": "🌀",
+              "t": "Digestivo"
+            },
+            {
+              "v": "constipacion",
+              "i": "🔒",
+              "t": "Constipación"
+            },
+            {
+              "v": "hinchazon",
+              "i": "🎈",
+              "t": "Hinchazón"
+            },
+            {
+              "v": "cabeza",
+              "i": "🤕",
+              "t": "Cabeza"
+            },
+            {
+              "v": "hormigueo",
+              "i": "⚡",
+              "t": "Hormigueo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comida",
+      "titulo": "Comida",
+      "icono": "🍽️",
+      "color": "#FFB38A",
+      "campos": [
+        {
+          "id": "tipo",
+          "tipo": "multi",
+          "etiqueta": "Hoy comí",
+          "opciones": [
+            {
+              "v": "sana",
+              "i": "🥗",
+              "t": "Casera / sana"
+            },
+            {
+              "v": "chatarra",
+              "i": "🍔",
+              "t": "Chatarra"
+            },
+            {
+              "v": "deshoras",
+              "i": "⏰",
+              "t": "A deshoras"
+            },
+            {
+              "v": "azucar",
+              "i": "🍬",
+              "t": "Mucho azúcar"
+            },
+            {
+              "v": "harinas",
+              "i": "🍞",
+              "t": "Harinas"
+            },
+            {
+              "v": "cafeina",
+              "i": "☕",
+              "t": "Cafeína"
+            },
+            {
+              "v": "lacteos",
+              "i": "🥛",
+              "t": "Lácteos"
+            },
+            {
+              "v": "alcohol",
+              "i": "🍷",
+              "t": "Alcohol"
+            },
+            {
+              "v": "snacks",
+              "i": "🍿",
+              "t": "Snacks"
+            }
+          ]
+        },
+        {
+          "id": "desayuno",
+          "tipo": "hora",
+          "etiqueta": "🍳 Desayuno"
+        },
+        {
+          "id": "almuerzo",
+          "tipo": "hora",
+          "etiqueta": "🍲 Almuerzo"
+        },
+        {
+          "id": "cena",
+          "tipo": "hora",
+          "etiqueta": "🍝 Cena"
+        }
+      ]
+    },
+    {
+      "id": "ejercicio",
+      "titulo": "Ejercicio",
+      "icono": "🏋️‍♀️",
+      "color": "#6FD3E8",
+      "campos": [
+        {
+          "id": "tipo",
+          "tipo": "escala",
+          "opciones": [
+            {
+              "v": 0,
+              "i": "🛋️",
+              "t": "Nada"
+            },
+            {
+              "v": 1,
+              "i": "🚶‍♀️",
+              "t": "Suave"
+            },
+            {
+              "v": 2,
+              "i": "🏃‍♀️",
+              "t": "Moderado"
+            },
+            {
+              "v": 3,
+              "i": "🔥",
+              "t": "Intenso"
+            }
+          ]
+        },
+        {
+          "id": "minutos",
+          "tipo": "numero",
+          "etiqueta": "⏱️ Tiempo total",
+          "unidad": "min",
+          "paso": 5
+        }
+      ]
+    },
+    {
+      "id": "sol",
+      "titulo": "Sol",
+      "icono": "☀️",
+      "color": "#FFE066",
+      "campos": [
+        {
+          "id": "tiempo",
+          "tipo": "escala",
+          "opciones": [
+            {
+              "v": 0,
+              "i": "🌑",
+              "t": "Nada"
+            },
+            {
+              "v": 1,
+              "i": "🌤️",
+              "t": "< 15 min"
+            },
+            {
+              "v": 2,
+              "i": "☀️",
+              "t": "15-30 min"
+            },
+            {
+              "v": 3,
+              "i": "🌞",
+              "t": "+30 min"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "habitos",
+      "titulo": "Hábitos",
+      "icono": "✨",
+      "color": "#B5E48C",
+      "campos": [
+        {
+          "id": "hechos",
+          "tipo": "multi",
+          "etiqueta": "Hoy sí…",
+          "opciones": [
+            {
+              "v": "positivo",
+              "i": "💭",
+              "t": "Pensé positivo"
+            },
+            {
+              "v": "vestir",
+              "i": "👗",
+              "t": "Me vestí bien"
+            },
+            {
+              "v": "meta",
+              "i": "🚀",
+              "t": "Avancé mi meta soñada"
+            }
+          ]
+        },
+        {
+          "id": "agua",
+          "tipo": "contador",
+          "etiqueta": "Agua (vasos de 250 ml)",
+          "max": 8,
+          "icono": "💧"
+        },
+        {
+          "id": "redes",
+          "tipo": "numero",
+          "etiqueta": "Redes sociales",
+          "unidad": "min",
+          "paso": 5
+        },
+        {
+          "id": "estudio",
+          "tipo": "numero",
+          "etiqueta": "Estudio",
+          "unidad": "min",
+          "paso": 15
+        }
+      ]
+    },
+    {
+      "id": "resumen",
+      "titulo": "Mi día",
+      "icono": "📝",
+      "color": "#E0C3FC",
+      "campos": [
+        {
+          "id": "texto",
+          "tipo": "texto",
+          "placeholder": "Mi día en 1-2 frases…",
+          "max": 200
+        }
+      ]
+    }
+  ],
+  "metas": [
+    {
+      "id": "dormir",
+      "i": "😴",
+      "t": "Dormir ≤ 22:30",
+      "tipo": "hora_max",
+      "sec": "sueno",
+      "campo": "dormir",
+      "valor": "22:30",
+      "info": "Dormir temprano y a la misma hora. Dormir bien = más energía y mejor ánimo.",
+      "cuenta": "✅ si te dormiste a las 22:30 o antes."
+    },
+    {
+      "id": "cena",
+      "i": "🍽️",
+      "t": "Cena 18:30-19:30",
+      "tipo": "hora_rango",
+      "sec": "comida",
+      "campo": "cena",
+      "desde": "18:30",
+      "hasta": "19:30",
+      "info": "Cenar siempre a la misma hora. Una hora fija ordena tu noche y tu sueño.",
+      "cuenta": "✅ si cenaste entre 18:30 y 19:30."
+    },
+    {
+      "id": "agua",
+      "i": "💧",
+      "t": "2 L de agua",
+      "tipo": "min_parcial",
+      "sec": "habitos",
+      "campo": "agua",
+      "meta": 8,
+      "parcial": 4,
+      "info": "Tomar 2 L de agua al día (mínimo 1 L). Ayuda con la energía y la concentración.",
+      "cuenta": "✅ con 8 vasos (2 L) · ½ con 4 vasos (1 L).",
+      "unidad": "vasos"
+    },
+    {
+      "id": "redes",
+      "i": "📱",
+      "t": "Redes ≤ 30 min",
+      "tipo": "max",
+      "sec": "habitos",
+      "campo": "redes",
+      "valor": 30,
+      "info": "Máximo 30 min de redes al día. Menos celular = más tiempo para tus metas y mejor sueño.",
+      "cuenta": "✅ si usaste redes 30 min o menos.",
+      "unidad": "min"
+    },
+    {
+      "id": "estudio",
+      "i": "📚",
+      "t": "Estudiar 1 h",
+      "tipo": "min_parcial",
+      "sec": "habitos",
+      "campo": "estudio",
+      "meta": 60,
+      "parcial": 30,
+      "info": "Estudiar un poco cada día (~1 h) en vez de 0 h o 5 h seguidas. Espaciado = menos estrés y aprendes más.",
+      "cuenta": "✅ con 60 min · ½ con 30 min.",
+      "unidad": "min"
+    },
+    {
+      "id": "positivo",
+      "i": "💭",
+      "t": "Pensar positivo",
+      "tipo": "incluye",
+      "sec": "habitos",
+      "campo": "hechos",
+      "valor": "positivo",
+      "info": "Pensar positivo: hablarte bonito y cortar los pensamientos negativos. Menos estrés.",
+      "cuenta": "✅ si marcaste 💭 en Hábitos."
+    },
+    {
+      "id": "vestir",
+      "i": "👗",
+      "t": "Vestirme bien",
+      "tipo": "incluye",
+      "sec": "habitos",
+      "campo": "hechos",
+      "valor": "vestir",
+      "info": "Vestirte bien. Te sientes mejor contigo mismo.",
+      "cuenta": "✅ si marcaste 👗 en Hábitos."
+    },
+    {
+      "id": "meta",
+      "i": "🚀",
+      "t": "Meta soñada",
+      "tipo": "incluye",
+      "sec": "habitos",
+      "campo": "hechos",
+      "valor": "meta",
+      "info": "Avanzar tus metas grandes (proyectos, side job…) aunque sea un pasito.",
+      "cuenta": "✅ si marcaste 🚀 en Hábitos."
+    }
+  ]
+}
